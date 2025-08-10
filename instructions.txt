@@ -1,0 +1,21 @@
+1.create a new folder
+2.open it in vscode
+3.create a new venv(virtual environment)
+    python -m venv venv_name
+4.activate venv
+    venv_name\Scripts\Activate
+5.create a requirements.txt file(That contains all the library and packages name)
+6.install packages from the requirements file
+    pip install -r requirements.txt
+7.verify Langchain installation
+    from langchain import langchain
+    print(langchain.__version__)
+
+# To delete the virtual environment
+    Remove-Item -Recurse -Force E:\LangChainModel\newenv
+
+# to run streamlit
+    streamlit run Prompts\prompts_ui.py
+# to stop straamlit 
+    ctrl + c
+

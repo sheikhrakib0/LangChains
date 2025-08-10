@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nPlease summarize the research paper titled \"{paper_input}\" with the following specification:\nExplanatin Style: {style_input}\nExplanation Length: {length_input}\n1. Mathematical Details\n2. Analogies\nIf certain information isn't available in the paper, response with \" I don't know\".\nEnsure the summary is clear and aligned with the paper\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}

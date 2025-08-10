@@ -1,0 +1,31 @@
+# Langchain core
+langchain
+langchain-core
+
+# langchain Genai
+langchain-google-Genai
+google-generativeai
+
+# Lanchain openai
+langchain-openai
+
+#Hugging Face transformers
+langchain-huggingface
+transformers
+huggingface-hub
+sentence-transformers
+
+# invironment variable management
+python-dotenv
+
+# Machine Learning libraries
+numpy
+scikit-learn
+#PyTorch
+
+
+# for ui
+streamlit
+
+# For pydantic
+pydantic
